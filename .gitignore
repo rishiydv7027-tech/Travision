@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Node
+node_modules/
+build/
+dist/
+
+# Data/logs
+data/processed/*
+!data/processed/.gitkeep
+logs/*
+
+# Ignore data logs or model files if large
+*.log
+*.pkl
+*.h5

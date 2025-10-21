@@ -1,0 +1,5 @@
+trip_id,distance,time,mode
+1,12,30,Car
+2,5,15,Bike
+3,1,5,Walk
+4,25,40,Bus

@@ -1,0 +1,15 @@
+
+=== Data Preprocessing Run at 2025-10-06 05:27:30 ===
+✅ sample_trip.csv cleaned → 2 rows saved
+
+Processed files: 1
+Total input rows: 2
+Total cleaned rows: 2
+
+=== Data Preprocessing Run at 2025-10-20 10:15:28 ===
+✅ sample_trip.csv cleaned → 2 rows saved
+✅ travel_test.csv cleaned → 4 rows saved
+
+Processed files: 2
+Total input rows: 6
+Total cleaned rows: 6
